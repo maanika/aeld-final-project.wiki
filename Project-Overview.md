@@ -149,15 +149,19 @@ The project will use [Buildroot](https://buildroot.org/) as the build system.
 2. ALSA programming
 3. Performance analysis on Linux (CPU utilisation, Audio Latency, and Scheduling Jitter)
 
+# Shared Material
+
+No code resued from previous work
+
 # Source Code Organization
 Buildroot will be hosted [here](https://github.com/maanika/aeld-final-project)
 
 The audio engine source code will be hosted here [here](https://github.com/maanika/embedded-audio-platform)
 
-## Team project members:
+## Group Overview
 
-Team Members:
-- Maanika - Lead Engineer
+This is an induvidual project
 
-# [Schedule Page](https://github.com/users/maanika/projects/2/views/1)
+# Schedule Page
+The schedule page is located [here](https://github.com/users/maanika/projects/2/views/1)
 
