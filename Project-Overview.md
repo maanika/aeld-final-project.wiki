@@ -159,5 +159,5 @@ The audio engine source code will be hosted here [here](https://github.com/maani
 Team Members:
 - Maanika - Lead Engineer
 
-# [Schedule Page]()
+# [Schedule Page](https://github.com/users/maanika/projects/2/views/1)
 
