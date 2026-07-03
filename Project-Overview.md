@@ -139,7 +139,7 @@ No code resued from previous work
 
 # Source Code Organization
 
-Buildroot repository will be hosted at [aeld-final-project](https://github.com/maanika/aeld-final-project)
+Buildroot repository will be hosted at [rt-pedal](https://github.com/maanika/aeld-final-project)
 
 The audio engine application will be hosted at [embedded-audio-platform](https://github.com/maanika/embedded-audio-platform)
 
